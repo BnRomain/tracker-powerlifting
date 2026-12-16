@@ -40,7 +40,7 @@ The template is shared read-only. You use the tracker by making your own copy (F
 ## Security Measures
 
 * **CodeQL** code scanning on the GitHub Actions workflows for every pull request and every push to `main`.
-* **Dependabot** version updates for the GitHub Actions, plus Dependabot security updates. Patch and minor updates are merged automatically only once the required checks of `main` have passed.
+* **Dependabot** version updates for the GitHub Actions, plus Dependabot security updates. Every update, major ones included, is merged automatically, and only once the required checks of `main` have passed.
 * **Dependency review** blocks pull requests that introduce dependencies with known vulnerabilities of moderate severity or higher.
 * **Secret scanning** with push protection.
 * **Least privilege** in CI: the workflows get a read-only token, and only the Dependabot auto-merge workflow can write, for pull requests opened by Dependabot in this repository.
